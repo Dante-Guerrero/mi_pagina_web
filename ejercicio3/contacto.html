@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto - Zoológico del HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contáctanos</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="animales.html">Animales</a> |
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Envíanos un mensaje</legend>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="animal">Animal favorito:</label>
+        <select id="animal" name="animal">
+          <option>León</option>
+          <option>Elefante</option>
+          <option>Delfín</option>
+        </select>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje"></textarea>
+
+        <input type="submit" value="Enviar">
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Zoológico del HTML</p>
+  </footer>
+</body>
+</html>
